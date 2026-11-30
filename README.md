@@ -6,6 +6,8 @@ Every rule comes from a real test and says why it holds and how much data stands
 
 By [@sarvar.rasulev](https://www.instagram.com/sarvar.rasulev/). The tests ran on that account.
 
+Companion skill: [light-prompt-lab](https://github.com/Sarsher/light-prompt-lab), lighting for AI image and video prompts.
+
 ## What is inside
 
 | File | What it holds |
