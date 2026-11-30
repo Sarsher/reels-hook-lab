@@ -1,0 +1,77 @@
+# Evidence
+
+Anonymised cases behind the rules. Figures are rounded. All are from one account and a few weeks of posting, so sample sizes are small; the small ones are marked.
+
+## Case 1. One body, three openings (long "what if" story, about 3 min, trials)
+
+| Opening | Views | Skip | Avg watch | Follows |
+|---|---|---|---|---|
+| Bare conditional first line ("if one day you woke up in…"), one still shot held 4.5 s, 0.5 s of silence first | about 240 (18 h) | 48% | 45 s | 0 |
+| Same line and voice; four fast cards with large numbers, voice from frame 0 | about 420 (15 h) | 34% | 65 s | 0 |
+| New line: "Imagine you went back N years and remember everything", stake in the next sentence; moving picture from frame 0, face close-up | about 360,000 (one day) | 22% | 94 s | 217 |
+
+- First against second isolates the picture (H2). Samples are small: 170 and 280 viewers.
+- The third changed wording, picture and voice take together; their shares are not separable.
+- The third was the third near-identical upload and still spread: the earlier two had almost no reach.
+- Audience of the third: about 20% aged 13–17, 44% aged 18–24. Many commented that they were not born or were small children in the period, and that they watched to the end "as if it could happen".
+- At 1 h the third had 32% skip and 0 sends; at one day 22% and about 2,000 sends.
+
+## Case 2. One body, two openings (long story about a person, about 2:45, trials, both at 1.08× speed)
+
+| Opening | Views | Skip | Left at 0:10–0:12 | Avg watch | Follows |
+|---|---|---|---|---|---|
+| Question carrying the fact: a person who owned a huge sum and met a strange fate | about 55,000 (21 h) | 13.5% | about 75% | 92 s | 82 |
+| A mysterious object untouched for many years | about 1,900 (17 h) | 21% | about 55% | 52 s | 1 |
+
+- The second was posted later and may have been limited as a repeat, so the gap in views is overstated. The percentages are the usable part.
+- Same speed in both, so speed does not explain the difference.
+- Of 141 profile visits after the first, 82 became follows; only 0.4% of viewers visited the profile.
+
+## Case 3. One body, two openings (topic the audience took part in, about 2:20, trials)
+
+| Opening | Views | Skip | Avg watch | Send rate | Follows per viewer |
+|---|---|---|---|---|---|
+| "Did you ever do X?" | about 30,000 | 24% | 76 s | 4.2% | 0.28% |
+| Number plus the familiar topic | about 12,000 | 15% | 83 s | 4.1% | 0.52% |
+
+- Better percentages came with 2.5 times fewer views: percentages do not predict reach.
+- Send rate is the same in both: it follows the topic.
+- Link clicks came from cold viewers here, which the wide reel in case 1 barely produced.
+
+## Case 4. Published reels, followers in the Feed (three long stories)
+
+- Skip rates 45%, 50–52% and 56%; 80–90% of viewers were followers; follows 0, 2 and 7.
+- The opening with an object and an empty question, no person, was the worst (56%); two openings with faces and a personal loss were better. Style, topic and line form changed together in the worst one.
+- After the first 8 s the curves are nearly flat: the stories hold.
+- The same reel posted as a trial with a new opening had a 13.5% skip rate. Placement, not only the opening, drives the follower numbers.
+
+## Case 5. Participated topic against outside-view topic (published, same age)
+
+- The participated topic had the weaker opening and 35% more views; its sends were 2.6 times higher and grew faster than views between hour 9 and hour 24.
+- The outside-view story was watched longer and saved more, but sent less.
+
+## Case 6. First episode of a three-part series (about 1:30, trial, at 4 h)
+
+- About 12,400 views, skip 25%, average watch 41 s of 93.
+- Profile visits 5.5% of viewers, follows per viewer 0.59%, many link clicks: the best of all reels per viewer.
+- The curve kept falling to about 50% near 0:12, then stayed flat. The first story beat was at 16 s.
+- Two variants with shorter openings were posted while this one was still growing and got 3 and 1 views (repeat).
+
+## Case 7. Short wordless reels (trials)
+
+| Reel | Views | Skip | Send | Save | Follows |
+|---|---|---|---|---|---|
+| 0:26, recognisable pain, payoff at the end | about 21,000 | 49% | 3.3% | 1.5% | 55 |
+| 0:15, good-looking scene | about 2,700 | 44% | 1.3% | 0.7% | 1 |
+| 0:07, good-looking scene | about 2,400 | 50% | 0.5% | 0.3% | 1 |
+
+- At 7 h the first had about 2,000 views and 1 follow; a note written then that it "gives no reason to follow" was wrong.
+
+## Benchmarks from these cases (non-followers)
+
+- Skip rate: 13.5–25% for working long stories; 34–48% for openings that failed.
+- Average watch: about half the length on working long stories.
+- Send rate: 0.7–0.9% on outside-view stories, 4.1–4.2% on a participated topic, 3.3% on a working short reel.
+- Follows per viewer: 0.09% (widest reel) to 0.5–0.6% (participated topic, series opener).
+
+These are one account's figures. Build your own table before using them as targets.

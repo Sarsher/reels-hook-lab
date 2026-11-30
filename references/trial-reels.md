@@ -1,0 +1,66 @@
+# Trial reels, repeats and reading results
+
+## What a Trial reel is
+
+A Trial reel is shown only to non-followers at first and does not appear on the profile until it is shared with everyone. It is the only clean place to test an opening: published reels are watched 80–90% by followers in the Feed, who skip at 45–56% whatever the opening is.
+
+What Instagram states (in-app "Best practices" and its own explainer videos):
+- Using a trial for content you have already shared may limit its reach. Experiment with new content.
+- The trial should tell a complete story on its own with a strong hook; non-followers may not have seen your other reels.
+- Compare a trial with other trials, or with non-follower views of regular reels. A trial almost always starts with less reach than a regular reel.
+- Look at sends, likes and watch time. Not in the first 10 minutes: wait a couple of hours.
+- When a trial has reached its audience, share it to the feed and profile.
+- Content against the Recommendation Guidelines can affect the ability to create trials (Account Status).
+
+## Repeat uploads
+
+Instagram detects a repeat by the picture. When it does, it may show: "This trial reel won't get much reach… it looks like something you shared before."
+
+| Change against an already posted reel | Result |
+|---|---|
+| New first seconds of picture and a new first line; the original had almost no reach | distributed normally, in one case to the best result of all |
+| New 3–8 s opening and 1.07× speed; the original was still growing | 3 and 1 views |
+| Music only | explicit repeat notice |
+| Re-cut of a reel already published to followers | 0 views |
+
+Decisions and why:
+- **One upload per reel.** No re-upload with the same picture, whatever changes in music, caption, cover, speed or grade. Why: about 90% identical picture was treated as a copy; changing audio did nothing.
+- **Test a new opening on the next new reel**, not on a copy of a posted one. Why: the copy's reach is cut, so its views say nothing about the opening.
+- **A second opening for the same reel only when the first got almost no reach**, and with a new picture in the first seconds. Why: Instagram recommends only the original while it is relatively new; a dead original does not compete.
+- **Move a successful trial to the profile with "Share with everyone"**, never by uploading again. Do it when growth slows. After that the percentages mix in followers and can no longer be compared with other trials.
+- **If the repeat notice appears**, post no more copies; open its options and record what is offered.
+- **In a pair, the later variant's views and follows are unreliable.** Percentages are counted among those who did see the reel and remain usable.
+
+Open questions: whether a visible grade or speed change alone passes detection (do not rely on it); whether a commercial music track mixed into the original audio holds a reel back through rights matching. Until settled, use only tracks with no Content ID claims. This is a precaution, not a proven cause.
+
+## When a reel shows 0–3 views
+
+Check in this order:
+1. Is it a copy of something already posted? Most likely cause.
+2. Account Status: is the account eligible for recommendations?
+3. Was it posted through a third-party scheduler? Those can fail to publish as a trial.
+4. Music: is a commercial track baked into the audio?
+5. Age: wait about a day before concluding.
+
+## Reading a trial
+
+- Ages: 2–4 hours and about one day. Compare trials with trials at the same age.
+- Skip rate rises as a trial spreads (for example 9% at 2 h and 13.5% at 21 h; 38% at 7 h and 49% at one day). A fresh trial always looks better than an old one.
+- The first hour is a poor guide to percentages: one reel went from 32% skip and 0 sends at 1 h to 22% and about 2,000 sends at one day. A prediction made at 1 h that it would stall was wrong.
+- Speed of views is the useful early signal: about 2,600 views in the first hour against 240–420 in 15–18 h for weaker openings of the same reel.
+- A reel with a few hundred views after several hours rarely recovers (229 at 2 h, 242 at 18 h).
+- Follows come from trials, not from published reels: a published reel gave 0 follows in 4 days because its viewers already followed; trials gave tens to hundreds.
+- Watch the funnel: viewers → profile visits → follows. On a long story only 0.4% of viewers opened the profile, but more than half of those followed. The narrow point is the profile visit, so the reel itself must give a reason to go there (a series, a teaser).
+- A trial is invisible on the profile. If it sends many people to the profile, they will not find it there until it is shared with everyone.
+
+## A test routine
+
+1. Write one reel with two openings that differ in one thing only.
+2. Post one opening as a trial. Read it at 2–4 hours and at one day.
+3. If it has almost no reach, post the second opening with a new picture in the first seconds.
+4. If it works, share it with everyone when growth slows and carry the opening's form to the next new reel as the thing to test again.
+5. Log every result with age, placement, first line and frame-0 description.
+
+## AI "virality predictor" tools
+
+One such tool was checked against real data on seven openings. Its overall score put every clip between 41 and 47, including reels whose real skip rates differed by 7 points and an outside reel with over a million views. Its "hold rate" was 88–100% for clips that really held 47%. Decision: never use such scores to forecast views or to decide whether to publish. At most, use a per-second attention curve to compare two versions of one opening that differ in one change, and check it against a real retention graph before trusting it.
