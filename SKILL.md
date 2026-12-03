@@ -30,7 +30,7 @@ Use `references/checklist.md` to check an opening before posting, `references/lo
 - Percentages do not predict the size of reach. In a pair, pick the winner by skip rate and follows per viewer, not by views.
 - Topic decides sends; the first line does not. Two openings on one reel had the same send rate.
 - Wide and warm are different jobs. A scenario anyone can imagine brings reach; a topic the viewer personally took part in brings sends, follows per viewer and link clicks.
-- Instagram matches the picture of an upload. A copy with new music, speed or caption is treated as a repeat and gets almost no reach.
+- Instagram matches the picture of an upload. A copy with new music, speed or caption is treated as a repeat and gets almost no reach. A trial copy with a new opening can still spread when the original lived on the profile among followers.
 - The first hour misleads on percentages. Speed of views in the first hours is the useful early signal; settle the reading at about one day.
 
 ## Rules of evidence

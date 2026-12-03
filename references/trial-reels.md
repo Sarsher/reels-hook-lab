@@ -19,14 +19,18 @@ Instagram detects a repeat by the picture. When it does, it may show: "This tria
 | Change against an already posted reel | Result |
 |---|---|
 | New first seconds of picture and a new first line; the original had almost no reach | distributed normally, in one case to the best result of all |
-| New 3–8 s opening and 1.07× speed; the original was still growing | 3 and 1 views |
+| New first seconds and first line, posted as a trial 2–3 days later; the original was on the profile with 20–30 thousand views, mostly from followers | distributed in 3 cases of 4 (about 55,000, 30,000 and 12,000 views) |
+| New 3–8 s opening and 1.07× speed, trial against trial; the original was still growing among non-followers | 3 and 1 views |
 | Music only | explicit repeat notice |
-| Re-cut of a reel already published to followers | 0 views |
+| Re-cut of a reel already published to followers | 0 views (the fourth case of the row above; not explained) |
+
+Working reading, ours and not Instagram's rule: a copy is limited when it goes to the same audience as its original. A trial copy of a trial competes with it among non-followers. A trial copy of a reel that lived in followers' feeds reaches people who never saw the original.
 
 Decisions and why:
-- **One upload per reel.** No re-upload with the same picture, whatever changes in music, caption, cover, speed or grade. Why: about 90% identical picture was treated as a copy; changing audio did nothing.
-- **Test a new opening on the next new reel**, not on a copy of a posted one. Why: the copy's reach is cut, so its views say nothing about the opening.
-- **A second opening for the same reel only when the first got almost no reach**, and with a new picture in the first seconds. Why: Instagram recommends only the original while it is relatively new; a dead original does not compete.
+- **Never re-upload the same picture.** New music, caption, cover, speed or grade do not make a new reel. Why: about 90% identical picture was treated as a copy; changing audio did nothing.
+- **A copy needs a different audience, a new picture and first line in the first 4–8 s, and a finished original.** One copy per reel at a time, 2–3 days after the original stops growing. Why: copies posted this way after a profile post spread 3 times of 4; a second copy of the same reel got about 1,900 views against 55,000 for the first; copies posted while the original was growing got 3 and 1.
+- **Prefer to test a new opening on the next new reel.** Why: a copy's reach may be cut, so its views say less about the opening than its percentages do.
+- **A second trial opening for the same trial only when the first got almost no reach**, and with a new picture in the first seconds. Why: Instagram recommends only the original while it is relatively new; a dead original does not compete.
 - **Move a successful trial to the profile with "Share with everyone"**, never by uploading again. Do it when growth slows. After that the percentages mix in followers and can no longer be compared with other trials.
 - **If the repeat notice appears**, post no more copies; open its options and record what is offered.
 - **In a pair, the later variant's views and follows are unreliable.** Percentages are counted among those who did see the reel and remain usable.
@@ -57,7 +61,7 @@ Check in this order:
 
 1. Write one reel with two openings that differ in one thing only.
 2. Post one opening as a trial. Read it at 2–4 hours and at one day.
-3. If it has almost no reach, post the second opening with a new picture in the first seconds.
+3. If it has almost no reach, post the second opening with a new picture in the first seconds. If the reel was first posted to the profile, a trial with a new opening can follow 2–3 days later.
 4. If it works, share it with everyone when growth slows and carry the opening's form to the next new reel as the thing to test again.
 5. Log every result with age, placement, first line and frame-0 description.
 
