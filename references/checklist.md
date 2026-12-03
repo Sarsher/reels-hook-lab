@@ -24,6 +24,6 @@ Run before posting. Each line points to its rule in `hook-rules.md`.
 ## The reel as a whole
 - [ ] It is understandable without any other reel (P4).
 - [ ] It ends with a teaser of the next topic and a follow card (H6).
-- [ ] Its picture has not been uploaded before in any version (`trial-reels.md`).
+- [ ] Its picture has not been uploaded before; or it is a trial copy of a profile reel that stopped growing, with a new picture and first line in the first 4–8 s (`trial-reels.md`).
 - [ ] The music has no Content ID claims (precaution, see `open-questions.md`).
 - [ ] Only one thing differs from the previous test, and it is written down.

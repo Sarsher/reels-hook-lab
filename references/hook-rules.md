@@ -32,7 +32,7 @@ Kept here so they are not proposed again.
 - "Never open with a question." The best opening measured was a question that carried the fact.
 - "Show the subject of the cover first, bring people in from line 2." An opening on an object with no person had the worst skip rate; openings with faces held better.
 - "An opening that differs from the previous reel helps." No effect shown.
-- "A repeat upload does not hurt if the opening is new." True only when the original had almost no reach; see `trial-reels.md`.
+- "A repeat upload does not hurt if the opening is new." True when the original had almost no reach, or when it was on the profile and the copy goes out as a trial; not for a trial copy of a growing trial. See `trial-reels.md`.
 - "A reel with average skip and average sends stops at a few hundred views." That was the opening, not the reel: the same body later reached hundreds of thousands.
 
 ## Topic rules
