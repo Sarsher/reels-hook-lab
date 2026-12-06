@@ -81,6 +81,17 @@ Anonymised cases behind the rules. Figures are rounded. All are from one account
 - Not separable: the spoken line, the amounts on screen, the topic itself (loans, get-rich claims), the cover, and money hashtags in the description.
 - Next check: the second reel with only the first 8–10 s, the cover and the description changed (no amounts, no "gives money" line), posted once as a trial.
 
+## Case 9. Three copies of one long reel in one day (about 2:35)
+
+- The original ran as a trial (about 7,800 views at 18 h, all non-followers, skip 27%, average watch 70 s of 159) and was then shared with everyone.
+- Right after that, three copies went out one hour apart. Each had a new opening and ending, about 10 s of new picture, and the same middle of about 145 s.
+- Result: about 100 views each. No repeat notice.
+- This is a failed first batch three times, not a block (a block gives 0–3 views).
+- The conditions for a copy were not met: one copy at a time, 2–3 days after the original stops growing.
+- Not separable: no gap after the original, three copies sharing one audience within three hours, and a small share of new picture on a long reel (about 6%).
+- The three openings cannot be compared from this.
+- Still open: whether a single copy, posted under the conditions, works on a reel this long.
+
 ## Benchmarks from these cases (non-followers)
 
 - Skip rate: 13.5–25% for working long stories; 34–48% for openings that failed.

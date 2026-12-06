@@ -5,6 +5,7 @@
 - New working rule H11: no money amounts, no "someone gives or earns money" line and no happy face beside cash or a card in the first 8–10 s or on the cover, even in a warning reel.
 - New case 8 with the two reels behind it (0 and 3 views as trials, new pictures, no notice).
 - Checklist, the 0–3 views check list and the open questions updated to match. H4 now points to H11 for sums of money.
+- New case 9: three copies of one long reel posted an hour apart stopped at about 100 views each. Added the decision never to post several copies on one day, and the difference between a failed first batch (about 100 views) and a block (0–3).
 
 ## 2026-12-03
 
