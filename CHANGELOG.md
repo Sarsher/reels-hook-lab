@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06
+
+- New working rule H11: no money amounts, no "someone gives or earns money" line and no happy face beside cash or a card in the first 8–10 s or on the cover, even in a warning reel.
+- New case 8 with the two reels behind it (0 and 3 views as trials, new pictures, no notice).
+- Checklist, the 0–3 views check list and the open questions updated to match. H4 now points to H11 for sums of money.
+
 ## 2026-12-03
 
 - Corrected the repeat-upload section. Earlier text said copies spread only when the original had almost no reach. In fact trial copies with a new opening also spread after originals with 20–30 thousand views on the profile. The rule "one upload per reel" is replaced by conditions for a copy.

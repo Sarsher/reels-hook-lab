@@ -9,12 +9,14 @@ Run before posting. Each line points to its rule in `hook-rules.md`.
 - [ ] Plain words, no niche terms (H3).
 - [ ] Someone who has never seen the account understands it.
 - [ ] The fact and the number are true and sourced.
+- [ ] It does not say that someone gives, gets or earns money (H11).
 
 ## Frames 0–3 s
 - [ ] Voice starts on frame 0, no silent lead-in (H2).
 - [ ] Frame 0 shows a face with emotion or something large to read (H2).
 - [ ] First cut by about 1.5 s; no shot held still for 3–4 s (H2).
 - [ ] Caption from frame 0 (H5).
+- [ ] No money amounts on screen in the first 8–10 s, and no happy face next to cash or a bank card (H11).
 
 ## Up to 0:12
 - [ ] The first story beat lands by 6–8 s (H10).
@@ -23,6 +25,7 @@ Run before posting. Each line points to its rule in `hook-rules.md`.
 
 ## The reel as a whole
 - [ ] It is understandable without any other reel (P4).
+- [ ] The cover carries no money amounts; with the sound off, the cover and the first 10 s cannot be taken for an easy-money or loan advert (H11).
 - [ ] It ends with a teaser of the next topic and a follow card (H6).
 - [ ] Its picture has not been uploaded before; or it is a trial copy of a profile reel that stopped growing, with a new picture and first line in the first 4–8 s (`trial-reels.md`).
 - [ ] The music has no Content ID claims (precaution, see `open-questions.md`).
