@@ -31,6 +31,7 @@ Use `references/checklist.md` to check an opening before posting, `references/lo
 - Topic decides sends; the first line does not. Two openings on one reel had the same send rate.
 - Wide and warm are different jobs. A scenario anyone can imagine brings reach; a topic the viewer personally took part in brings sends, follows per viewer and link clicks.
 - Instagram matches the picture of an upload. A copy with new music, speed or caption is treated as a repeat and gets almost no reach. A trial copy with a new opening can still spread when the original lived on the profile among followers.
+- Money in the first seconds can stop a new reel dead. Two reels that opened on money amounts or a "they give me money" line got 0 and 3 views as trials, although both were warnings and neither was a repeat. Keep amounts, money-gain lines and the cover's figures out of the first 8–10 s (H11).
 - The first hour misleads on percentages. Speed of views in the first hours is the useful early signal; settle the reading at about one day.
 
 ## Rules of evidence

@@ -44,7 +44,8 @@ Check in this order:
 2. Account Status: is the account eligible for recommendations?
 3. Was it posted through a third-party scheduler? Those can fail to publish as a trial.
 4. Music: is a commercial track baked into the audio?
-5. Age: wait about a day before concluding.
+5. The first 10 s and the cover: money amounts, a line about someone giving or earning money, a happy face beside cash or a card? Two new reels with such openings got 0 and 3 views with no notice (`hook-rules.md` H11, `evidence.md` case 8).
+6. Age: wait about a day before concluding.
 
 ## Reading a trial
 

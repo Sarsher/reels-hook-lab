@@ -67,6 +67,20 @@ Anonymised cases behind the rules. Figures are rounded. All are from one account
 
 - At 7 h the first had about 2,000 views and 1 follow; a note written then that it "gives no reason to follow" was wrong.
 
+## Case 8. Money in the first seconds (two long reels with new pictures, trials)
+
+| Reel | What the first seconds held | Result |
+|---|---|---|
+| A story that debunks a get-rich claim | A banner "small sum → very large sum" in the hook; the same claim as a question on the cover | 0 views after a day, no notice |
+| A warning about a debt product, all-new topic and picture | Frame 0: a happy character holding a bank card and saying, in effect, "they are giving me money"; a large amount on a top bar with a small "estimate" label; at 1.2 s a large red total-to-repay figure; the cover repeated the figures | 3 views after more than 2 days, no notice, Account Status clean |
+
+- Neither was a repeat: both pictures were new.
+- In both the reel argues against the money claim, but that only becomes clear after the opening (at about 10 s in the second).
+- The second reel took the number out of the spoken line and kept it on screen. That was not enough.
+- The small "estimate" label did not help. An earlier reel that showed a large hypothetical sum under such a label did spread; it had no "gives me money" line and no happy face beside a card.
+- Not separable: the spoken line, the amounts on screen, the topic itself (loans, get-rich claims), the cover, and money hashtags in the description.
+- Next check: the second reel with only the first 8–10 s, the cover and the description changed (no amounts, no "gives money" line), posted once as a trial.
+
 ## Benchmarks from these cases (non-followers)
 
 - Skip rate: 13.5–25% for working long stories; 34–48% for openings that failed.
