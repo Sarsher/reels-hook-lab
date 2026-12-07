@@ -22,6 +22,8 @@ Instagram detects a repeat by the picture. When it does, it may show: "This tria
 | New first seconds and first line, posted as a trial 2–3 days later; the original was on the profile with 20–30 thousand views, mostly from followers | distributed in 3 cases of 4 (about 55,000, 30,000 and 12,000 views) |
 | New 3–8 s opening and 1.07× speed, trial against trial; the original was still growing among non-followers | 3 and 1 views |
 | Three copies of one long reel (about 2:35), each with a new opening and ending of about 10 s and the same middle, posted one hour apart right after the trial original was shared with everyone | about 100 views each, no notice (case 9) |
+| New first 7 s and a new ending on a reel of about 95 s, the rest the same (case 10) | explicit repeat notice |
+| New first 8–10 s, cover and description; the first upload had been blocked at 3 views (case 8) | distributed (about 215 views at 6 h) |
 | Music only | explicit repeat notice |
 | Re-cut of a reel already published to followers | 0 views (the fourth case of the row above; not explained) |
 
@@ -30,6 +32,7 @@ Working reading, ours and not Instagram's rule: a copy is limited when it goes t
 Decisions and why:
 - **Never re-upload the same picture.** New music, caption, cover, speed or grade do not make a new reel. Why: about 90% identical picture was treated as a copy; changing audio did nothing.
 - **A copy needs a different audience, a new picture and first line in the first 4–8 s, and a finished original.** One copy per reel at a time, 2–3 days after the original stops growing. Why: copies posted this way after a profile post spread 3 times of 4; a second copy of the same reel got about 1,900 views against 55,000 for the first; copies posted while the original was growing got 3 and 1.
+- **One upload per middle, as the default for long reels.** A second version with a new opening is for a reel whose first upload had almost no reach, or for a profile reel under the copy conditions above. Why: on reels of 1.5–2.5 min a new opening is 5–10% of the picture, and such second versions got a repeat notice or about 100 views (cases 9 and 10), while a re-post after a blocked first upload spread (case 8).
 - **Never post several copies of one reel on the same day.** Why: three copies an hour apart each stopped at about 100 views, and nothing could be learned about their openings, because each met a more used-up audience than the one before.
 - **Tell a failed first batch from a block.** About 100 views with no notice means the copy was shown to a first batch and not carried further; 0–3 views means it was held back. They call for different checks.
 - **Prefer to test a new opening on the next new reel.** Why: a copy's reach may be cut, so its views say less about the opening than its percentages do.

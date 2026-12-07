@@ -79,7 +79,9 @@ Anonymised cases behind the rules. Figures are rounded. All are from one account
 - The second reel took the number out of the spoken line and kept it on screen. That was not enough.
 - The small "estimate" label did not help. An earlier reel that showed a large hypothetical sum under such a label did spread; it had no "gives me money" line and no happy face beside a card.
 - Not separable: the spoken line, the amounts on screen, the topic itself (loans, get-rich claims), the cover, and money hashtags in the description.
-- Next check: the second reel with only the first 8–10 s, the cover and the description changed (no amounts, no "gives money" line), posted once as a trial.
+- Follow-up: the second reel was posted again as a trial with only the first 8–10 s, the cover and the description changed (no amounts, no "gives money" line, a cover without figures, no money hashtags). At 6 h: about 215 views, all non-followers, Reels tab 89%, skip 49.5%, average watch 17 s of 139, likes 3.1%, no sends, saves or follows. The block was gone.
+- The new opening itself was weak: with the sums removed, the first line only stated a thesis and held no stake. About 35% were left at 8 s and about 15% from 20 s to 60 s. Two thirds of the viewers were under 25, an age the topic hardly touches.
+- This second upload of the same middle was not treated as a repeat: the first had been seen by 3 people.
 
 ## Case 9. Three copies of one long reel in one day (about 2:35)
 
@@ -91,6 +93,12 @@ Anonymised cases behind the rules. Figures are rounded. All are from one account
 - Not separable: no gap after the original, three copies sharing one audience within three hours, and a small share of new picture on a long reel (about 6%).
 - The three openings cannot be compared from this.
 - Still open: whether a single copy, posted under the conditions, works on a reel this long.
+
+## Case 10. A second version with a new opening, about 95 s
+
+- First version posted; then a second version whose first 7 s (new line, new shots) and closing question were new and whose remaining 85 s or so were the same, about 90% of the picture.
+- Instagram showed the notice that the video looks like one shared before, and the second version did not spread.
+- Placement and the gap between the uploads were not recorded.
 
 ## Benchmarks from these cases (non-followers)
 
