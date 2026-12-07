@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07
+
+- Case 8 follow-up: the blocked reel, re-posted with a new opening, cover and description and no money in them, reached recommendations (3 → about 215 views at 6 h). Its new opening was weak because nothing replaced the sum as the stake; added that step to the opening routine.
+- New case 10: a second version with a new 7 s opening on a 95 s reel got the repeat notice.
+- New default for long reels: one upload per middle.
+
 ## 2026-12-06
 
 - New working rule H11: no money amounts, no "someone gives or earns money" line and no happy face beside cash or a card in the first 8–10 s or on the cover, even in a warning reel.
