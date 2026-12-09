@@ -28,5 +28,7 @@ Run before posting. Each line points to its rule in `hook-rules.md`.
 - [ ] The cover carries no money amounts; with the sound off, the cover and the first 10 s cannot be taken for an easy-money or loan advert (H11).
 - [ ] It ends with a teaser of the next topic and a follow card (H6).
 - [ ] Its picture has not been uploaded before; or it is a trial copy of a profile reel that stopped growing, with a new picture and first line in the first 4–8 s (`trial-reels.md`).
+- [ ] If it is a new version of a posted reel: the wording, the on-screen title and the description are new too, not only the picture (case 11).
+- [ ] The AI label will be set at upload if the voice is cloned or generated.
 - [ ] The music has no Content ID claims (precaution, see `open-questions.md`).
 - [ ] Only one thing differs from the previous test, and it is written down.

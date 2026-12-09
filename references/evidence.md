@@ -100,6 +100,15 @@ Anonymised cases behind the rules. Figures are rounded. All are from one account
 - Instagram showed the notice that the video looks like one shared before, and the second version did not spread.
 - Placement and the gap between the uploads were not recorded.
 
+## Case 11. A full remake of the same reel, about 100 s (trial)
+
+- Third upload of the topic from case 10: every shot new (a different world), a new voice take with reworded lines, new music and caption colours, no amounts in the first 10 s.
+- Kept: the story, the facts and their order, most of the words, the same cloned voice, the same on-screen title bar and chapter titles, the same ending (two-button choice, "write in the comments", follow card), a price range in the middle.
+- Result: 1–3 views as a trial, the same as the second version. Account Status was normal and the AI label was set.
+- Ruled out for this upload: repeated picture, money in the opening, missing AI label, account-level ineligibility.
+- Two readings, not separated: Instagram recognises a repeat by speech, on-screen text or description as well as by picture (more likely, since the first version with the same middle was distributed); or the middle (a price range plus "are you selling or buying?") reads as investment advice. Instagram's Recommendations page, read on the day, lists no finance or price-forecast category; it does list unoriginal repurposed content and undisclosed realistic AI audio.
+- Not recorded: the descriptions of the three uploads, and the first version's views and placement.
+
 ## Benchmarks from these cases (non-followers)
 
 - Skip rate: 13.5–25% for working long stories; 34–48% for openings that failed.

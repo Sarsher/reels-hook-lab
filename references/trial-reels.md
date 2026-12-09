@@ -14,7 +14,7 @@ What Instagram states (in-app "Best practices" and its own explainer videos):
 
 ## Repeat uploads
 
-Instagram detects a repeat by the picture. When it does, it may show: "This trial reel won't get much reach… it looks like something you shared before."
+Instagram detects a repeat by the picture, and a new picture alone does not clear it (case 11: same script and on-screen title, all shots new, 1–3 views). When it detects one, it may show: "This trial reel won't get much reach… it looks like something you shared before."
 
 | Change against an already posted reel | Result |
 |---|---|
@@ -32,6 +32,8 @@ Working reading, ours and not Instagram's rule: a copy is limited when it goes t
 Decisions and why:
 - **Never re-upload the same picture.** New music, caption, cover, speed or grade do not make a new reel. Why: about 90% identical picture was treated as a copy; changing audio did nothing.
 - **A copy needs a different audience, a new picture and first line in the first 4–8 s, and a finished original.** One copy per reel at a time, 2–3 days after the original stops growing. Why: copies posted this way after a profile post spread 3 times of 4; a second copy of the same reel got about 1,900 views against 55,000 for the first; copies posted while the original was growing got 3 and 1.
+- **A new version needs new text as well as a new picture.** Different wording, a different on-screen title and a different description. Why: a remake with every shot new, no money in the opening, the AI label set and a clean Account Status still got 1–3 views; what it shared with the earlier uploads was the script, the title bar, the voice and the ending (case 11). Whether speech, on-screen text or the description is what gets matched is not separated.
+- **Set the AI label on every upload with a cloned or generated voice.** Why: Instagram lists undisclosed realistic AI audio among content it does not recommend.
 - **One upload per middle, as the default for long reels.** A second version with a new opening is for a reel whose first upload had almost no reach, or for a profile reel under the copy conditions above. Why: on reels of 1.5–2.5 min a new opening is 5–10% of the picture, and such second versions got a repeat notice or about 100 views (cases 9 and 10), while a re-post after a blocked first upload spread (case 8).
 - **Never post several copies of one reel on the same day.** Why: three copies an hour apart each stopped at about 100 views, and nothing could be learned about their openings, because each met a more used-up audience than the one before.
 - **Tell a failed first batch from a block.** About 100 views with no notice means the copy was shown to a first batch and not carried further; 0–3 views means it was held back. They call for different checks.
@@ -46,7 +48,7 @@ Open questions: whether a visible grade or speed change alone passes detection (
 ## When a reel shows 0–3 views
 
 Check in this order:
-1. Is it a copy of something already posted? Most likely cause.
+1. Is it a copy of something already posted? Most likely cause. A remake with a new picture but the same script and on-screen title counts too (`evidence.md` case 11).
 2. Account Status: is the account eligible for recommendations?
 3. Was it posted through a third-party scheduler? Those can fail to publish as a trial.
 4. Music: is a commercial track baked into the audio?
