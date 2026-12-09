@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09
+
+- New case 11: a full remake (every shot new, same script, on-screen title and voice) got 1–3 views as a trial, with a normal Account Status and the AI label set.
+- Corrected the finding "Instagram matches the picture": a new picture alone does not make a new reel. New decision: a new version needs new wording, on-screen title and description as well.
+- Added: set the AI label on uploads with a cloned or generated voice (Instagram lists undisclosed realistic AI audio as not recommended).
+- New open question: whether a repeat is recognised by words as well as by picture.
+
 ## 2026-12-07
 
 - Case 8 follow-up: the blocked reel, re-posted with a new opening, cover and description and no money in them, reached recommendations (3 → about 215 views at 6 h). Its new opening was weak because nothing replaced the sum as the stake; added that step to the opening routine.
